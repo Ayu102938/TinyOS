@@ -1,6 +1,9 @@
 # TinyOS
 TinyGoを基幹に置いた組み込みOS
 
+## ディレクトリ構成
+
+```text
 TinyOS/
 ├── go.mod                      # module tinyos
 ├── hal/                        # インターフェース定義（実装非依存）
@@ -11,7 +14,10 @@ TinyOS/
 │   ├── supervisor/             # サービス登録・起動・監視
 │   └── mem/                    # プール, 予算管理
 ├── services/                   # 全部Go（goroutine）
-│   ├── logger/ uart/ gpio/ fs/
+│   ├── logger/
+│   ├── uart/
+│   ├── gpio/
+│   └── fs/
 ├── abi/                        # メッセージ型（Goの型定義が唯一の真実）
 ├── firmware/
 │   ├── esp32/
@@ -19,8 +25,11 @@ TinyOS/
 │   │   ├── hal.go              # machine.UART / machine.Pin の実装
 │   │   ├── c/                  # ← 最小限。flash stub, 必要ならtimer ISR
 │   │   └── Makefile
-│   └── host/main.go            # PCで同じサービスを動かす
+│   └── host/
+│       └── main.go             # PCで同じサービスを動かす
 ├── tests/                      # go test -race
 ├── tools/
-├── docs/adr/                   # 設計判断と C vs Go の計測
+├── docs/
+│   └── adr/                    # 設計判断と C vs Go の計測
 └── README.md
+```
