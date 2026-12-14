@@ -2,7 +2,7 @@
 TinyGoを基幹に置いた組み込みOS
 
 TinyOS/
-├── go.mod                      # module ayuos
+├── go.mod                      # module tinyos
 ├── hal/                        # インターフェース定義（実装非依存）
 │   ├── hal.go                  # UART, GPIO, Flash, Timer, IRQ
 │   └── host/                   # PC用のfake実装
